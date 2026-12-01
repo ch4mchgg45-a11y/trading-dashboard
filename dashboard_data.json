@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-11-30T12:07:58.920575+00:00",
+  "generato_il": "2026-12-01T02:58:40.294237+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
@@ -1092,13 +1092,13 @@
   "fronte4": {
     "nome": "Trend filter 10 mesi (lungo termine)",
     "capitale_iniziale": 2000.0,
-    "capitale_attuale": 1965.92,
+    "capitale_attuale": 1960.44,
     "capitale_massimo": 2000.0,
-    "rendimento_pct": -1.7,
-    "drawdown_pct": 1.7,
-    "mesi_processati": 2,
+    "rendimento_pct": -1.98,
+    "drawdown_pct": 1.98,
+    "mesi_processati": 3,
     "mesi_positivi": 0,
-    "mesi_negativi": 2,
+    "mesi_negativi": 3,
     "percentuale_successo": 0.0,
     "curva_capitale": [
       {
@@ -1112,9 +1112,20 @@
       {
         "data": "2026-10",
         "capitale": 1965.92
+      },
+      {
+        "data": "2026-11",
+        "capitale": 1960.44
       }
     ],
     "storico_mensile": [
+      {
+        "mese": "2026-11",
+        "rendimento_pct": -0.28,
+        "in_mercato": 61,
+        "totale": 108,
+        "capitale_dopo": 1960.44
+      },
       {
         "mese": "2026-10",
         "rendimento_pct": -0.48,
@@ -1173,6 +1184,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": 9.634590485104168
+    "token_giorni_rimasti": 9.01605606150463
   }
 }
