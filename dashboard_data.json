@@ -1,15 +1,15 @@
 {
-  "generato_il": "2026-12-01T20:44:11.990327+00:00",
+  "generato_il": "2026-12-02T16:40:08.370963+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
-    "capitale_attuale": 2094.59,
+    "capitale_attuale": 2135.73,
     "capitale_massimo": 2229.59,
-    "rendimento_pct": 4.73,
-    "drawdown_pct": 6.06,
-    "operazioni_vinte": 25,
+    "rendimento_pct": 6.79,
+    "drawdown_pct": 4.21,
+    "operazioni_vinte": 26,
     "operazioni_perse": 41,
-    "percentuale_successo": 37.9,
+    "percentuale_successo": 38.8,
     "per_strumento": {
       "Oro": {
         "vinte": 1,
@@ -17,9 +17,9 @@
         "percentuale_successo": 50.0
       },
       "ETF Mercati Sviluppati": {
-        "vinte": 3,
+        "vinte": 4,
         "perse": 8,
-        "percentuale_successo": 27.3
+        "percentuale_successo": 33.3
       },
       "GBP/JPY": {
         "vinte": 13,
@@ -42,16 +42,7 @@
         "percentuale_successo": 50.0
       }
     },
-    "posizioni_aperte": [
-      {
-        "strumento": "ETF Mercati Sviluppati",
-        "direzione": "LONG",
-        "data_apertura": "2026-11-27T11:30:00-05:00",
-        "prezzo_ingresso": 66.7300033569336,
-        "stop_loss": 66.05814361572266,
-        "take_profit": 68.07372283935547
-      }
-    ],
+    "posizioni_aperte": [],
     "curva_capitale": [
       {
         "data": null,
@@ -320,6 +311,10 @@
       {
         "data": "2026-11-17T09:30:00-05:00",
         "capitale": 2094.59
+      },
+      {
+        "data": "2026-12-02T09:30:00-05:00",
+        "capitale": 2135.73
       }
     ],
     "storico_operazioni": [
@@ -328,9 +323,9 @@
         "strumento": "ETF Mercati Sviluppati",
         "direzione": "LONG",
         "data_apertura": "2026-11-27T11:30:00-05:00",
-        "data_chiusura": null,
-        "stato": "aperta",
-        "esito": null
+        "data_chiusura": "2026-12-02T09:30:00-05:00",
+        "stato": "chiusa",
+        "esito": "take profit"
       },
       {
         "id": 78,
@@ -1039,13 +1034,13 @@
   "fronte3": {
     "nome": "Time Series Momentum (portafoglio)",
     "capitale_iniziale": 2000.0,
-    "capitale_attuale": 1959.27,
+    "capitale_attuale": 1932.65,
     "capitale_massimo": 2000.0,
-    "rendimento_pct": -2.04,
-    "drawdown_pct": 2.04,
-    "mesi_processati": 3,
+    "rendimento_pct": -3.37,
+    "drawdown_pct": 3.37,
+    "mesi_processati": 4,
     "mesi_positivi": 0,
-    "mesi_negativi": 3,
+    "mesi_negativi": 4,
     "percentuale_successo": 0.0,
     "curva_capitale": [
       {
@@ -1063,9 +1058,20 @@
       {
         "data": "2026-10",
         "capitale": 1959.27
+      },
+      {
+        "data": "2026-11",
+        "capitale": 1932.65
       }
     ],
     "storico_mensile": [
+      {
+        "mese": "2026-11",
+        "rendimento_pct": -1.36,
+        "long": 72,
+        "short": 36,
+        "capitale_dopo": 1932.65
+      },
       {
         "mese": "2026-10",
         "rendimento_pct": -1.19,
@@ -1161,6 +1167,22 @@
         "prezzo_ingresso": 3.3399999141693115,
         "stop_loss": 2.753000020980835,
         "take_profit": 3.9039998054504395
+      },
+      {
+        "strumento": "Cotone",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-01T00:00:00-05:00",
+        "prezzo_ingresso": 86.43000030517578,
+        "stop_loss": 74.02999877929688,
+        "take_profit": 94.6500015258789
+      },
+      {
+        "strumento": "Tesla",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-01T00:00:00-05:00",
+        "prezzo_ingresso": 424.4599914550781,
+        "stop_loss": 338.1499938964844,
+        "take_profit": 500.5400085449219
       }
     ],
     "curva_capitale": [
@@ -1170,6 +1192,26 @@
       }
     ],
     "storico_operazioni": [
+      {
+        "id": 2,
+        "strumento": "Cotone",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-01T00:00:00-05:00",
+        "data_chiusura": null,
+        "stato": "aperta",
+        "esito": null,
+        "rendimento_pct": null
+      },
+      {
+        "id": 3,
+        "strumento": "Tesla",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-01T00:00:00-05:00",
+        "data_chiusura": null,
+        "stato": "aperta",
+        "esito": null,
+        "rendimento_pct": null
+      },
       {
         "id": 1,
         "strumento": "Gas naturale",
@@ -1184,6 +1226,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": 8.276105881886574
+    "token_giorni_rimasti": 7.445592220949075
   }
 }
