@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-02T16:40:08.370963+00:00",
+  "generato_il": "2026-12-03T18:41:27.337594+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
@@ -42,7 +42,16 @@
         "percentuale_successo": 50.0
       }
     },
-    "posizioni_aperte": [],
+    "posizioni_aperte": [
+      {
+        "strumento": "ETF Petrolio & Gas",
+        "direzione": "SHORT",
+        "data_apertura": "2026-12-03T12:30:00-05:00",
+        "prezzo_ingresso": 173.3300018310547,
+        "stop_loss": 175.02848325456893,
+        "take_profit": 169.93303898402624
+      }
+    ],
     "curva_capitale": [
       {
         "data": null,
@@ -318,6 +327,15 @@
       }
     ],
     "storico_operazioni": [
+      {
+        "id": 80,
+        "strumento": "ETF Petrolio & Gas",
+        "direzione": "SHORT",
+        "data_apertura": "2026-12-03T12:30:00-05:00",
+        "data_chiusura": null,
+        "stato": "aperta",
+        "esito": null
+      },
       {
         "id": 79,
         "strumento": "ETF Mercati Sviluppati",
@@ -1226,6 +1244,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": 7.445592220949075
+    "token_giorni_rimasti": 6.361344917627315
   }
 }
