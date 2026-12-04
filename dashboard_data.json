@@ -1,15 +1,15 @@
 {
-  "generato_il": "2026-12-04T09:53:43.167189+00:00",
+  "generato_il": "2026-12-04T18:52:09.609564+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
-    "capitale_attuale": 2135.73,
+    "capitale_attuale": 2178.15,
     "capitale_massimo": 2229.59,
-    "rendimento_pct": 6.79,
-    "drawdown_pct": 4.21,
-    "operazioni_vinte": 26,
+    "rendimento_pct": 8.91,
+    "drawdown_pct": 2.31,
+    "operazioni_vinte": 27,
     "operazioni_perse": 41,
-    "percentuale_successo": 38.8,
+    "percentuale_successo": 39.7,
     "per_strumento": {
       "Oro": {
         "vinte": 1,
@@ -37,21 +37,12 @@
         "percentuale_successo": 37.5
       },
       "ETF Petrolio & Gas": {
-        "vinte": 8,
+        "vinte": 9,
         "perse": 8,
-        "percentuale_successo": 50.0
+        "percentuale_successo": 52.9
       }
     },
-    "posizioni_aperte": [
-      {
-        "strumento": "ETF Petrolio & Gas",
-        "direzione": "SHORT",
-        "data_apertura": "2026-12-03T12:30:00-05:00",
-        "prezzo_ingresso": 173.3300018310547,
-        "stop_loss": 175.02848325456893,
-        "take_profit": 169.93303898402624
-      }
-    ],
+    "posizioni_aperte": [],
     "curva_capitale": [
       {
         "data": null,
@@ -324,6 +315,10 @@
       {
         "data": "2026-12-02T09:30:00-05:00",
         "capitale": 2135.73
+      },
+      {
+        "data": "2026-12-04T09:30:00-05:00",
+        "capitale": 2178.15
       }
     ],
     "storico_operazioni": [
@@ -332,9 +327,9 @@
         "strumento": "ETF Petrolio & Gas",
         "direzione": "SHORT",
         "data_apertura": "2026-12-03T12:30:00-05:00",
-        "data_chiusura": null,
-        "stato": "aperta",
-        "esito": null
+        "data_chiusura": "2026-12-04T09:30:00-05:00",
+        "stato": "chiusa",
+        "esito": "take profit"
       },
       {
         "id": 79,
@@ -1244,6 +1239,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": 5.727828364710648
+    "token_giorni_rimasti": 5.35391121119213
   }
 }
