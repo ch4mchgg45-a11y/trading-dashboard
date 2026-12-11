@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-10T08:09:12.155408+00:00",
+  "generato_il": "2026-12-11T01:53:10.502385+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
@@ -1209,6 +1209,14 @@
         "prezzo_ingresso": 424.4599914550781,
         "stop_loss": 338.1499938964844,
         "take_profit": 500.5400085449219
+      },
+      {
+        "strumento": "Cisco",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-09T00:00:00-05:00",
+        "prezzo_ingresso": 120.56999969482422,
+        "stop_loss": 103.58000183105469,
+        "take_profit": 135.63999938964844
       }
     ],
     "curva_capitale": [
@@ -1218,6 +1226,16 @@
       }
     ],
     "storico_operazioni": [
+      {
+        "id": 4,
+        "strumento": "Cisco",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-09T00:00:00-05:00",
+        "data_chiusura": null,
+        "stato": "aperta",
+        "esito": null,
+        "rendimento_pct": null
+      },
       {
         "id": 2,
         "strumento": "Cotone",
@@ -1252,6 +1270,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": -0.19959048034722224
+    "token_giorni_rimasti": -0.9384602378009259
   }
 }
