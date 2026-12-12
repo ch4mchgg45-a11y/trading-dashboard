@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-11T17:54:03.454228+00:00",
+  "generato_il": "2026-12-12T09:18:17.398936+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
@@ -1177,23 +1177,21 @@
   "fronte_triplominimo": {
     "nome": "Triplo Minimo",
     "capitale_iniziale": 2000.0,
-    "capitale_attuale": 2000.0,
-    "capitale_massimo": 2000.0,
-    "rendimento_pct": 0.0,
+    "capitale_attuale": 2019.1,
+    "capitale_massimo": 2019.1,
+    "rendimento_pct": 0.96,
     "drawdown_pct": 0.0,
-    "operazioni_vinte": 0,
+    "operazioni_vinte": 1,
     "operazioni_perse": 0,
-    "percentuale_successo": 0.0,
-    "per_strumento": {},
+    "percentuale_successo": 100.0,
+    "per_strumento": {
+      "Gas naturale": {
+        "vinte": 1,
+        "perse": 0,
+        "percentuale_successo": 100.0
+      }
+    },
     "posizioni_aperte": [
-      {
-        "strumento": "Gas naturale",
-        "direzione": "LONG",
-        "data_apertura": "2026-11-12T00:00:00-05:00",
-        "prezzo_ingresso": 3.3399999141693115,
-        "stop_loss": 2.753000020980835,
-        "take_profit": 3.9039998054504395
-      },
       {
         "strumento": "Cotone",
         "direzione": "LONG",
@@ -1223,6 +1221,10 @@
       {
         "data": null,
         "capitale": 2000.0
+      },
+      {
+        "data": "2026-12-10 00:00:00-05:00",
+        "capitale": 2019.1
       }
     ],
     "storico_operazioni": [
@@ -1261,15 +1263,15 @@
         "strumento": "Gas naturale",
         "direzione": "LONG",
         "data_apertura": "2026-11-12T00:00:00-05:00",
-        "data_chiusura": null,
-        "stato": "aperta",
-        "esito": null,
-        "rendimento_pct": null
+        "data_chiusura": "2026-12-10T00:00:00-05:00",
+        "stato": "chiusa",
+        "esito": "take profit",
+        "rendimento_pct": 16.89
       }
     ]
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": -1.6057397659606483
+    "token_giorni_rimasti": -2.2475678363194445
   }
 }
