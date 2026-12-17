@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-17T07:00:00.908584+00:00",
+  "generato_il": "2026-12-17T14:05:40.606595+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
@@ -42,7 +42,16 @@
         "percentuale_successo": 52.9
       }
     },
-    "posizioni_aperte": [],
+    "posizioni_aperte": [
+      {
+        "strumento": "GBP/JPY",
+        "direzione": "SHORT",
+        "data_apertura": "2026-12-17T13:00:00+00:00",
+        "prezzo_ingresso": 205.61099243164062,
+        "stop_loss": 206.09292112077986,
+        "take_profit": 204.64713505336218
+      }
+    ],
     "curva_capitale": [
       {
         "data": null,
@@ -326,6 +335,15 @@
       }
     ],
     "storico_operazioni": [
+      {
+        "id": 82,
+        "strumento": "GBP/JPY",
+        "direzione": "SHORT",
+        "data_apertura": "2026-12-17T13:00:00+00:00",
+        "data_chiusura": null,
+        "stato": "aperta",
+        "esito": null
+      },
       {
         "id": 81,
         "strumento": "GBP/JPY",
@@ -1272,6 +1290,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": -7.151543643136574
+    "token_giorni_rimasti": -7.447142002719908
   }
 }
