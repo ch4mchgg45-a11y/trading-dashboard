@@ -1,15 +1,15 @@
 {
-  "generato_il": "2026-12-23T17:08:26.546939+00:00",
+  "generato_il": "2026-12-23T22:05:41.488020+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
-    "capitale_attuale": 2234.72,
-    "capitale_massimo": 2234.72,
-    "rendimento_pct": 11.74,
+    "capitale_attuale": 2277.63,
+    "capitale_massimo": 2277.63,
+    "rendimento_pct": 13.88,
     "drawdown_pct": 0.0,
-    "operazioni_vinte": 30,
+    "operazioni_vinte": 31,
     "operazioni_perse": 44,
-    "percentuale_successo": 40.5,
+    "percentuale_successo": 41.3,
     "per_strumento": {
       "Oro": {
         "vinte": 1,
@@ -27,9 +27,9 @@
         "percentuale_successo": 43.8
       },
       "Lululemon": {
-        "vinte": 0,
+        "vinte": 1,
         "perse": 9,
-        "percentuale_successo": 0.0
+        "percentuale_successo": 10.0
       },
       "Hang Seng": {
         "vinte": 3,
@@ -42,16 +42,7 @@
         "percentuale_successo": 55.6
       }
     },
-    "posizioni_aperte": [
-      {
-        "strumento": "Lululemon",
-        "direzione": "LONG",
-        "data_apertura": "2026-12-22T15:30:00-05:00",
-        "prezzo_ingresso": 91.70480346679688,
-        "stop_loss": 90.31480816432408,
-        "take_profit": 94.48479407174247
-      }
-    ],
+    "posizioni_aperte": [],
     "curva_capitale": [
       {
         "data": null,
@@ -352,6 +343,10 @@
       {
         "data": "2026-12-23T09:30:00-05:00",
         "capitale": 2234.72
+      },
+      {
+        "data": "2026-12-23T14:30:00-05:00",
+        "capitale": 2277.63
       }
     ],
     "storico_operazioni": [
@@ -360,9 +355,9 @@
         "strumento": "Lululemon",
         "direzione": "LONG",
         "data_apertura": "2026-12-22T15:30:00-05:00",
-        "data_chiusura": null,
-        "stato": "aperta",
-        "esito": null
+        "data_chiusura": "2026-12-23T14:30:00-05:00",
+        "stato": "chiusa",
+        "esito": "take profit"
       },
       {
         "id": 86,
@@ -1355,6 +1350,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": -13.574062606342594
+    "token_giorni_rimasti": -13.780485529398149
   }
 }
