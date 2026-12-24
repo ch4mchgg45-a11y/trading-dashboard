@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-24T10:00:03.396294+00:00",
+  "generato_il": "2026-12-24T17:08:05.497211+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
@@ -1293,6 +1293,22 @@
         "prezzo_ingresso": 120.56999969482422,
         "stop_loss": 103.58000183105469,
         "take_profit": 135.63999938964844
+      },
+      {
+        "strumento": "Netflix",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-22T00:00:00-05:00",
+        "prezzo_ingresso": 63.20000076293945,
+        "stop_loss": 56.560001373291016,
+        "take_profit": 69.3499984741211
+      },
+      {
+        "strumento": "AT&T",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-23T00:00:00-05:00",
+        "prezzo_ingresso": 24.18000030517578,
+        "stop_loss": 21.520000457763672,
+        "take_profit": 26.139999389648438
       }
     ],
     "curva_capitale": [
@@ -1306,6 +1322,26 @@
       }
     ],
     "storico_operazioni": [
+      {
+        "id": 6,
+        "strumento": "AT&T",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-23T00:00:00-05:00",
+        "data_chiusura": null,
+        "stato": "aperta",
+        "esito": null,
+        "rendimento_pct": null
+      },
+      {
+        "id": 5,
+        "strumento": "Netflix",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-22T00:00:00-05:00",
+        "data_chiusura": null,
+        "stato": "aperta",
+        "esito": null,
+        "rendimento_pct": null
+      },
       {
         "id": 4,
         "strumento": "Cisco",
@@ -1350,6 +1386,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": -14.276572431574074
+    "token_giorni_rimasti": -14.573818973055555
   }
 }
