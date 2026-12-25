@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-25T10:04:58.876998+00:00",
+  "generato_il": "2026-12-25T17:12:16.581208+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
@@ -1309,6 +1309,38 @@
         "prezzo_ingresso": 24.18000030517578,
         "stop_loss": 21.520000457763672,
         "take_profit": 26.139999389648438
+      },
+      {
+        "strumento": "ETF Immobiliare",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-24T00:00:00-05:00",
+        "prezzo_ingresso": 98.04000091552734,
+        "stop_loss": 90.39485145587362,
+        "take_profit": 105.3489406882194
+      },
+      {
+        "strumento": "Visa",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-24T00:00:00-05:00",
+        "prezzo_ingresso": 447.4100036621094,
+        "stop_loss": 393.27202123950275,
+        "take_profit": 495.6279726569816
+      },
+      {
+        "strumento": "Mastercard",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-24T00:00:00-05:00",
+        "prezzo_ingresso": 685.489990234375,
+        "stop_loss": 605.0,
+        "take_profit": 762.6499633789062
+      },
+      {
+        "strumento": "Thermo Fisher",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-24T00:00:00-05:00",
+        "prezzo_ingresso": 728.27001953125,
+        "stop_loss": 634.875903529935,
+        "take_profit": 820.4455809080924
       }
     ],
     "curva_capitale": [
@@ -1322,6 +1354,46 @@
       }
     ],
     "storico_operazioni": [
+      {
+        "id": 7,
+        "strumento": "ETF Immobiliare",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-24T00:00:00-05:00",
+        "data_chiusura": null,
+        "stato": "aperta",
+        "esito": null,
+        "rendimento_pct": null
+      },
+      {
+        "id": 8,
+        "strumento": "Visa",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-24T00:00:00-05:00",
+        "data_chiusura": null,
+        "stato": "aperta",
+        "esito": null,
+        "rendimento_pct": null
+      },
+      {
+        "id": 9,
+        "strumento": "Mastercard",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-24T00:00:00-05:00",
+        "data_chiusura": null,
+        "stato": "aperta",
+        "esito": null,
+        "rendimento_pct": null
+      },
+      {
+        "id": 10,
+        "strumento": "Thermo Fisher",
+        "direzione": "LONG",
+        "data_apertura": "2026-12-24T00:00:00-05:00",
+        "data_chiusura": null,
+        "stato": "aperta",
+        "esito": null,
+        "rendimento_pct": null
+      },
       {
         "id": 6,
         "strumento": "AT&T",
@@ -1386,6 +1458,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": -15.279992344756945
+    "token_giorni_rimasti": -15.576725037418981
   }
 }
