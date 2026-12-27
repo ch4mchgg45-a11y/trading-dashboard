@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-26T23:29:29.532979+00:00",
+  "generato_il": "2026-12-27T02:45:18.301188+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
@@ -1458,6 +1458,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": -16.838680493900462
+    "token_giorni_rimasti": -16.97466160701389
   }
 }
