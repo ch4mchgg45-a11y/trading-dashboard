@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-28T01:31:59.984502+00:00",
+  "generato_il": "2026-12-28T08:45:31.546302+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
@@ -42,7 +42,16 @@
         "percentuale_successo": 55.6
       }
     },
-    "posizioni_aperte": [],
+    "posizioni_aperte": [
+      {
+        "strumento": "Hang Seng",
+        "direzione": "SHORT",
+        "data_apertura": "2026-12-28T15:30:00+08:00",
+        "prezzo_ingresso": 22383.55078125,
+        "stop_loss": 22504.11767578125,
+        "take_profit": 22142.4169921875
+      }
+    ],
     "curva_capitale": [
       {
         "data": null,
@@ -350,6 +359,15 @@
       }
     ],
     "storico_operazioni": [
+      {
+        "id": 88,
+        "strumento": "Hang Seng",
+        "direzione": "SHORT",
+        "data_apertura": "2026-12-28T15:30:00+08:00",
+        "data_chiusura": null,
+        "stato": "aperta",
+        "esito": null
+      },
       {
         "id": 87,
         "strumento": "Lululemon",
@@ -1458,6 +1476,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": -17.923755163460648
+    "token_giorni_rimasti": -18.22481490976852
   }
 }
