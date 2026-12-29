@@ -1,15 +1,15 @@
 {
-  "generato_il": "2026-12-28T19:54:57.448679+00:00",
+  "generato_il": "2026-12-29T02:51:54.323020+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
-    "capitale_attuale": 2277.63,
+    "capitale_attuale": 2252.58,
     "capitale_massimo": 2277.63,
-    "rendimento_pct": 13.88,
-    "drawdown_pct": 0.0,
+    "rendimento_pct": 12.63,
+    "drawdown_pct": 1.1,
     "operazioni_vinte": 31,
-    "operazioni_perse": 44,
-    "percentuale_successo": 41.3,
+    "operazioni_perse": 45,
+    "percentuale_successo": 40.8,
     "per_strumento": {
       "Oro": {
         "vinte": 1,
@@ -33,8 +33,8 @@
       },
       "Hang Seng": {
         "vinte": 3,
-        "perse": 5,
-        "percentuale_successo": 37.5
+        "perse": 6,
+        "percentuale_successo": 33.3
       },
       "ETF Petrolio & Gas": {
         "vinte": 10,
@@ -42,16 +42,7 @@
         "percentuale_successo": 55.6
       }
     },
-    "posizioni_aperte": [
-      {
-        "strumento": "Hang Seng",
-        "direzione": "SHORT",
-        "data_apertura": "2026-12-28T15:30:00+08:00",
-        "prezzo_ingresso": 22383.55078125,
-        "stop_loss": 22504.11767578125,
-        "take_profit": 22142.4169921875
-      }
-    ],
+    "posizioni_aperte": [],
     "curva_capitale": [
       {
         "data": null,
@@ -356,6 +347,10 @@
       {
         "data": "2026-12-23T14:30:00-05:00",
         "capitale": 2277.63
+      },
+      {
+        "data": "2026-12-29T09:30:00+08:00",
+        "capitale": 2252.58
       }
     ],
     "storico_operazioni": [
@@ -364,9 +359,9 @@
         "strumento": "Hang Seng",
         "direzione": "SHORT",
         "data_apertura": "2026-12-28T15:30:00+08:00",
-        "data_chiusura": null,
-        "stato": "aperta",
-        "esito": null
+        "data_chiusura": "2026-12-29T09:30:00+08:00",
+        "stato": "chiusa",
+        "esito": "stop loss"
       },
       {
         "id": 87,
@@ -1476,6 +1471,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": -18.68969803261574
+    "token_giorni_rimasti": -18.97924521554398
   }
 }
