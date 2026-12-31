@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-31T09:08:33.397171+00:00",
+  "generato_il": "2026-12-31T17:27:21.045945+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
@@ -1233,14 +1233,14 @@
   "fronte4": {
     "nome": "Trend filter 10 mesi (lungo termine)",
     "capitale_iniziale": 2000.0,
-    "capitale_attuale": 1960.44,
+    "capitale_attuale": 1992.67,
     "capitale_massimo": 2000.0,
-    "rendimento_pct": -1.98,
-    "drawdown_pct": 1.98,
-    "mesi_processati": 3,
-    "mesi_positivi": 0,
+    "rendimento_pct": -0.37,
+    "drawdown_pct": 0.37,
+    "mesi_processati": 4,
+    "mesi_positivi": 1,
     "mesi_negativi": 3,
-    "percentuale_successo": 0.0,
+    "percentuale_successo": 25.0,
     "curva_capitale": [
       {
         "data": null,
@@ -1257,9 +1257,20 @@
       {
         "data": "2026-11",
         "capitale": 1960.44
+      },
+      {
+        "data": "2026-12",
+        "capitale": 1992.67
       }
     ],
     "storico_mensile": [
+      {
+        "mese": "2026-12",
+        "rendimento_pct": 1.64,
+        "in_mercato": 54,
+        "totale": 108,
+        "capitale_dopo": 1992.67
+      },
       {
         "mese": "2026-11",
         "rendimento_pct": -0.28,
@@ -1286,15 +1297,20 @@
   "fronte_triplominimo": {
     "nome": "Triplo Minimo",
     "capitale_iniziale": 2000.0,
-    "capitale_attuale": 2019.1,
-    "capitale_massimo": 2019.1,
-    "rendimento_pct": 0.96,
+    "capitale_attuale": 2036.7,
+    "capitale_massimo": 2036.7,
+    "rendimento_pct": 1.84,
     "drawdown_pct": 0.0,
-    "operazioni_vinte": 1,
+    "operazioni_vinte": 2,
     "operazioni_perse": 0,
     "percentuale_successo": 100.0,
     "per_strumento": {
       "Gas naturale": {
+        "vinte": 1,
+        "perse": 0,
+        "percentuale_successo": 100.0
+      },
+      "Cisco": {
         "vinte": 1,
         "perse": 0,
         "percentuale_successo": 100.0
@@ -1316,14 +1332,6 @@
         "prezzo_ingresso": 424.4599914550781,
         "stop_loss": 338.1499938964844,
         "take_profit": 500.5400085449219
-      },
-      {
-        "strumento": "Cisco",
-        "direzione": "LONG",
-        "data_apertura": "2026-12-09T00:00:00-05:00",
-        "prezzo_ingresso": 120.56999969482422,
-        "stop_loss": 103.58000183105469,
-        "take_profit": 135.63999938964844
       },
       {
         "strumento": "Netflix",
@@ -1382,6 +1390,10 @@
       {
         "data": "2026-12-10 00:00:00-05:00",
         "capitale": 2019.1
+      },
+      {
+        "data": "2026-12-30 00:00:00-05:00",
+        "capitale": 2036.7
       }
     ],
     "storico_operazioni": [
@@ -1450,10 +1462,10 @@
         "strumento": "Cisco",
         "direzione": "LONG",
         "data_apertura": "2026-12-09T00:00:00-05:00",
-        "data_chiusura": null,
-        "stato": "aperta",
-        "esito": null,
-        "rendimento_pct": null
+        "data_chiusura": "2026-12-30T00:00:00-05:00",
+        "stato": "chiusa",
+        "esito": "take profit",
+        "rendimento_pct": 12.5
       },
       {
         "id": 2,
@@ -1489,6 +1501,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": -21.240808551076388
+    "token_giorni_rimasti": -21.587193370625002
   }
 }
