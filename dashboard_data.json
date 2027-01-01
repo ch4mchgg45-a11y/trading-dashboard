@@ -1,5 +1,5 @@
 {
-  "generato_il": "2027-01-01T12:25:25.926706+00:00",
+  "generato_il": "2027-01-01T20:19:17.720578+00:00",
   "fronte1": {
     "nome": "Incrocio Medie Mobili",
     "capitale_iniziale": 2000.0,
@@ -1169,14 +1169,14 @@
   "fronte3": {
     "nome": "Time Series Momentum (portafoglio)",
     "capitale_iniziale": 2000.0,
-    "capitale_attuale": 1932.65,
+    "capitale_attuale": 1937.14,
     "capitale_massimo": 2000.0,
-    "rendimento_pct": -3.37,
-    "drawdown_pct": 3.37,
-    "mesi_processati": 4,
-    "mesi_positivi": 0,
+    "rendimento_pct": -3.14,
+    "drawdown_pct": 3.14,
+    "mesi_processati": 5,
+    "mesi_positivi": 1,
     "mesi_negativi": 4,
-    "percentuale_successo": 0.0,
+    "percentuale_successo": 20.0,
     "curva_capitale": [
       {
         "data": null,
@@ -1197,9 +1197,20 @@
       {
         "data": "2026-11",
         "capitale": 1932.65
+      },
+      {
+        "data": "2026-12",
+        "capitale": 1937.14
       }
     ],
     "storico_mensile": [
+      {
+        "mese": "2026-12",
+        "rendimento_pct": 0.23,
+        "long": 63,
+        "short": 45,
+        "capitale_dopo": 1937.14
+      },
       {
         "mese": "2026-11",
         "rendimento_pct": -1.36,
@@ -1501,6 +1512,6 @@
   },
   "conto_reale": {
     "disponibile": false,
-    "token_giorni_rimasti": -22.377527643136574
+    "token_giorni_rimasti": -22.706599334212964
   }
 }
